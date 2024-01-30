@@ -61,7 +61,7 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 
 ### Universal Content
 
-1.Header
+**1.Header**
 * Home
 * Plant Selection
 * Contact & Location
@@ -71,7 +71,7 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 * Gift Certificates
 * Social & News
 
-2.Footer
+**2.Footer**
 * About Outback Nursery
 * Contact Info
 * Sitemap
@@ -79,8 +79,8 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 
 ### Home Page
 
-1. Welcome Banner: A brief introduction to Outback Nursery with engaging visuals.
-2. Featured Sections
+**1. Welcome Banner:** A brief introduction to Outback Nursery with engaging visuals.
+**2. Featured Sections**
    * CTA to Seasonal Highlights: Directing users to the "Seasonal Deals" page for seasonal plant recommendations.
    * Plant Selection: Preview with a CTA to the full "Plant Selection" page.
    * Annette's Favourites: Teaser with a CTA to the detailed list of Annette's top picks.
@@ -92,7 +92,7 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 
 
 ### Plant Selection Page
-Plants
+**Plants**
 * Conifers
 * Deciduous Trees
 * Japanese Maples
@@ -101,7 +101,7 @@ Plants
 * Vines
 * Edibles
 
-Annette's Favourites
+**Annette's Favourites**
 Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Conifers, etc.)
 
 ### Contact & Location Page
