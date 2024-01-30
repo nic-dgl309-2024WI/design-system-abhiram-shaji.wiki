@@ -69,7 +69,7 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 
 
 ### Plant Selection Page
-1.Plants
+Plants
 * Conifers
 * Deciduous Trees
 * Japanese Maples
@@ -77,7 +77,8 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 * Grasses and Bamboo
 * Vines
 * Edibles
-2.Annette's Favourites
+
+Annette's Favourites
 Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Conifers, etc.)
 
 ### Contact & Location Page
