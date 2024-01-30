@@ -64,51 +64,50 @@ An eco-conscious beginner, needs a way to learn about sustainable gardening prac
 
 ### Home Page
 
-Welcome Banner: A brief introduction to Outback Nursery with engaging visuals.
-
-CTA to Seasonal Highlights: Directing users to the "Peak Seasons" page for seasonal plant recommendations.
-
-Featured Sections:
-
-Plant Selection: Preview with a CTA to the full "Plant Selection" page.
-
-Annette's Favourites: Teaser with a CTA to the detailed list of Annette's top picks.
-
-Gift Certificates: Highlight with a link to purchase options.
-
-Testimonials Preview: Snippets from customer testimonials with a CTA to the full testimonials page.
-
-Latest Updates: Quick links to "Social Media and Updates" section.
-
-Contact Info Teaser: Brief contact details with a CTA to the "Contact Information" page.
+1.Welcome Banner: A brief introduction to Outback Nursery with engaging visuals.
+2.CTA to Seasonal Highlights: Directing users to the "Peak Seasons" page for seasonal plant recommendations.
+3.Featured Sections:
+* Plant Selection: Preview with a CTA to the full "Plant Selection" page.
+* Annette's Favourites: Teaser with a CTA to the detailed list of Annette's top picks.
+* Gift Certificates: Highlight with a link to purchase options.
+* Testimonials Preview: Snippets from customer testimonials with a CTA to the full testimonials page.
+* Latest Updates: Quick links to "Social Media and Updates" section.
+* Contact Info Teaser: Brief contact details with a CTA to the "Contact Information" page.
 
 
 
 ### Plant Selection
-
-Conifers, Deciduous Trees, Japanese Maples, Shrubs, Grasses and Bamboo, Vines, Edibles
-
-Annette's Favourites - Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Conifers, etc.)
+1.Plants
+* Conifers
+* Deciduous Trees
+* Japanese Maples
+* Shrubs
+* Grasses and Bamboo
+* Vines
+* Edibles
+2.Annette's Favourites
+Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Conifers, etc.)
 
 ### Contact & Location
-Email, Address, Phone
-Contact Form
-Mailing List Signup
-Google Maps Location
+1. Email, Address, Phone
+2. Contact Form
+3. Mailing List Signup
+4. Google Maps Location
 
 ### Nursery Info
-Seasonal Closure Information
-Recommended Websites
-Nursery Specialization
-Additional Products
-Peak Seasons
-Testimonials from Customers: Organized by name (Don and Michael, Liane and JP Cardinal, etc.)
+1. Seasonal Closure Information
+2. Recommended Websites
+3. Nursery Specialization
+4. Additional Products
+5. Peak Seasons
+6. Testimonials from Customers: Organized by name (Don and Michael, Liane and JP Cardinal, etc.)
 
 ### Gift Certificates
-Gift Certificate Options
-Purchase Process
-Special Offers
+1. Gift Certificate Options
+2. Purchase Process
+3. Special Offers
 
 ### Social & News
-Event Announcements, Latest News and Updates
-Facebook Link
+1. Event Announcements
+2. Latest News and Updates
+3. Facebook Link
