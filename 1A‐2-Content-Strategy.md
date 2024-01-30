@@ -1,8 +1,6 @@
 # Outback Nursery Site Redesign
-***
 
 ## Business goals
-***
 
 ## User personas
 ### Emma
@@ -13,7 +11,6 @@ At 32, he is an experienced landscaper focused on growing his business and satis
 
 ### Zoe
 A 24-year-old, juggles studies with her passion for sustainable living. She's keen to start a small, environmentally friendly garden in her limited urban space. Despite her inexperience, Zoe is eager to learn and create a garden that mirrors her eco-friendly ethos.
-***
 
 ## Need statements
 ### The Hobby Gardener
@@ -24,10 +21,7 @@ Liam, a professional landscaper, needs a way to source a wide variety of high-qu
 
 ### The Eco-conscious Beginner
 Zoey, an eco-conscious beginner, needs a way to learn about sustainable gardening practices and find suitable plants for small spaces so that they can start an environmentally friendly garden at home.
-***
 
 ## Call to actions
-***
 
 ## Content outline
-***
