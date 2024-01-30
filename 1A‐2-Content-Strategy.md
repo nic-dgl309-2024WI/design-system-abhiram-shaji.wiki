@@ -59,12 +59,12 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 2. CTA to Seasonal Highlights: Directing users to the "Peak Seasons" page for seasonal plant recommendations.
 
 3. Featured Sections
-* Plant Selection: Preview with a CTA to the full "Plant Selection" page.
-* Annette's Favourites: Teaser with a CTA to the detailed list of Annette's top picks.
-* Gift Certificates: Highlight with a link to purchase options.
-* Testimonials Preview: Snippets from customer testimonials with a CTA to the full testimonials page.
-* Latest Updates: Quick links to "Social Media and Updates" section.
-* Contact Info Teaser: Brief contact details with a CTA to the "Contact Information" page.
+ * Plant Selection: Preview with a CTA to the full "Plant Selection" page.
+ * Annette's Favourites: Teaser with a CTA to the detailed list of Annette's top picks.
+ * Gift Certificates: Highlight with a link to purchase options.
+ * Testimonials Preview: Snippets from customer testimonials with a CTA to the full testimonials page.
+ * Latest Updates: Quick links to "Social Media and Updates" section.
+ * Contact Info Teaser: Brief contact details with a CTA to the "Contact Information" page.
 
 
 
