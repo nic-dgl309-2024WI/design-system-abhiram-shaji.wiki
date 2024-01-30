@@ -1,12 +1,9 @@
 # Outback Nursery Site Redesign
 
 ## Business goals
-### Expand Customer Reach
-Broaden the customer base to attract more visitors to the physical store location.
-### Community Engagement
-Foster a strong, interactive community of gardening enthusiasts and customers.
-### Seasonal Revenue Growth
-Increase sales and revenue during the off-peak winter months.
+* ### Expand Customer Reach - Broaden the customer base to attract more visitors to the physical store location.
+* ### Community Engagement - Foster a strong, interactive community of gardening enthusiasts and customers.
+* ### Seasonal Revenue Growth - Increase sales and revenue during the off-peak winter months.
 
 ## User personas
 ### Emma
