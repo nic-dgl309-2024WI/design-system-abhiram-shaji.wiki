@@ -30,12 +30,12 @@ An eco-conscious beginner, needs a way to learn about sustainable gardening prac
 
 ## Call to actions
 
-### Product Discovery : _Discover Your Perfect Plant Now!_
-### Sales Increase : _Give the Gift of Green (Buy a Gift Certificate Today!)_
-### Personalized Recommendations : _Explore Annette's Top Picks!_
-### Trust and Credibility Building : _Hear From Our Happy Plant Parents!_
-### Community Engagement : _Stay Updated (Check Out Our Latest News!)_
-### Customer Engagement : _Get in Touch With Us (We're Here to Help!)_
+* Product Discovery : _Discover Your Perfect Plant Now!_
+* Sales Increase : _Give the Gift of Green (Buy a Gift Certificate Today!)_
+* Personalized Recommendations : _Explore Annette's Top Picks!_
+* Trust and Credibility Building : _Hear From Our Happy Plant Parents!_
+* Community Engagement : _Stay Updated (Check Out Our Latest News!)_
+* Customer Engagement : _Get in Touch With Us (We're Here to Help!)_
 
 ## Content outline
 
