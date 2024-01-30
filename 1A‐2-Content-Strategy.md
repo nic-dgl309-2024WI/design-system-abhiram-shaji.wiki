@@ -64,9 +64,9 @@ An eco-conscious beginner, needs a way to learn about sustainable gardening prac
 
 ### Home Page
 
-1.Welcome Banner: A brief introduction to Outback Nursery with engaging visuals.
-2.CTA to Seasonal Highlights: Directing users to the "Peak Seasons" page for seasonal plant recommendations.
-3.Featured Sections:
+1. Welcome Banner: A brief introduction to Outback Nursery with engaging visuals.
+2. CTA to Seasonal Highlights: Directing users to the "Peak Seasons" page for seasonal plant recommendations.
+3. Featured Sections:
 * Plant Selection: Preview with a CTA to the full "Plant Selection" page.
 * Annette's Favourites: Teaser with a CTA to the detailed list of Annette's top picks.
 * Gift Certificates: Highlight with a link to purchase options.
