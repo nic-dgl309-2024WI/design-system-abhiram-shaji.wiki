@@ -3,12 +3,12 @@
 
 ## Business goals
 ***
-User personas
+## User personas
 ***
-Need statements
+## Need statements
 ***
-Call to actions
+## Call to actions
 ***
-Content outline
+## Content outline
 
 ***
