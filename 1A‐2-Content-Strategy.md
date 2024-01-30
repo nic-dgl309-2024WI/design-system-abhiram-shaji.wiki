@@ -77,7 +77,7 @@ An eco-conscious beginner, needs a way to learn about sustainable gardening prac
 
 
 
-### Plant Selection
+### Plant Selection Page
 1.Plants
 * Conifers
 * Deciduous Trees
@@ -89,13 +89,13 @@ An eco-conscious beginner, needs a way to learn about sustainable gardening prac
 2.Annette's Favourites
 Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Conifers, etc.)
 
-### Contact & Location
+### Contact & Location Page
 1. Email, Address, Phone
 2. Contact Form
 3. Mailing List Signup
 4. Google Maps Location
 
-### Nursery Info
+### Nursery Info Page
 1. Seasonal Closure Information
 2. Recommended Websites
 3. Nursery Specialization
@@ -103,12 +103,12 @@ Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Con
 5. Peak Seasons
 6. Testimonials from Customers: Organized by name (Don and Michael, Liane and JP Cardinal, etc.)
 
-### Gift Certificates
+### Gift Certificates Page
 1. Gift Certificate Options
 2. Purchase Process
 3. Special Offers
 
-### Social & News
+### Social & News Page
 1. Event Announcements
 2. Latest News and Updates
 3. Facebook Link
