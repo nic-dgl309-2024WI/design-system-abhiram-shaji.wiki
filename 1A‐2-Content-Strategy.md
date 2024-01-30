@@ -81,8 +81,7 @@ Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Con
 ### Contact & Location Page
 1. Email, Address, Phone
 2. Contact Form
-3. Mailing List Signup
-4. Google Maps Location
+3. Google Maps Location
 
 ### Nursery Info Page
 1. Seasonal Closure Information
