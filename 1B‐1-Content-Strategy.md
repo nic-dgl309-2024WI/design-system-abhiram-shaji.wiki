@@ -1,7 +1,7 @@
 # Outback Nursery Site Redesign
 
 ## Business goals
-**Product Discovery : ** Enhance customer engagement and satisfaction by providing an intuitive and personalized product discovery experience, leading to increased sales and customer loyalty.
+**Product Discovery** Enhance customer engagement and satisfaction by providing an intuitive and personalized product discovery experience, leading to increased sales and customer loyalty.
 
 **Seasonal Deals : ** Boost sales and attract new customers by offering enticing seasonal deals, while also encouraging repeat purchases from existing customers.
 **Sales Increase : **Drive revenue growth by promoting gift certificate sales, appealing to customers seeking thoughtful, sustainable gifts for friends and family.
