@@ -17,6 +17,14 @@ A 24-year-old, juggles studies with her passion for sustainable living. She's ke
 
 ## Need statements
 ***
+### The Hobby Gardener
+Emma, a hobby gardener, needs a way to access expert gardening advice and quality plants so that they can enhance their home garden and gardening skills.
+
+### The Professional Landscaper
+Liam, a professional landscaper, needs a way to source a wide variety of high-quality plants reliably so that they can meet client demands and grow their landscaping business.
+
+### The Eco-conscious Beginner
+Zoey, an eco-conscious beginner, needs a way to learn about sustainable gardening practices and find suitable plants for small spaces so that they can start an environmentally friendly garden at home.
 
 ## Call to actions
 ***
