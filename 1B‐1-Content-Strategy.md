@@ -1,19 +1,26 @@
 # Outback Nursery Site Redesign
 
 ## Business goals
-**Product Discovery** : Enhance customer engagement and satisfaction by providing an intuitive and personalized product discovery experience, leading to increased sales and customer loyalty.
+### Product Discovery: 
+Enhance customer engagement and satisfaction by providing an intuitive and personalized product discovery experience, leading to increased sales and customer loyalty.
 
-**Seasonal Deals** : Boost sales and attract new customers by offering enticing seasonal deals, while also encouraging repeat purchases from existing customers.
+### Seasonal Deals: 
+Boost sales and attract new customers by offering enticing seasonal deals, while also encouraging repeat purchases from existing customers.
 
-**Sales Increase** : Drive revenue growth by promoting gift certificate sales, appealing to customers seeking thoughtful, sustainable gifts for friends and family.
+### Sales Increase: 
+Drive revenue growth by promoting gift certificate sales, appealing to customers seeking thoughtful, sustainable gifts for friends and family.
 
-**Personalized Recommendations** : Improve customer experience and sales conversion through personalized plant recommendations, fostering a sense of trust and tailored service.
+### Personalized Recommendations: 
+Improve customer experience and sales conversion through personalized plant recommendations, fostering a sense of trust and tailored service.
 
-**Trust and Credibility Building** : Establish a strong brand reputation by showcasing customer testimonials, enhancing trust and credibility among potential and existing customers.
+### Trust and Credibility Building: 
+Establish a strong brand reputation by showcasing customer testimonials, enhancing trust and credibility among potential and existing customers.
 
-**Community Engagement** : Strengthen customer relationships and brand loyalty by actively engaging with the community through regular updates, news, and events.
+### Community Engagement: 
+Strengthen customer relationships and brand loyalty by actively engaging with the community through regular updates, news, and events.
 
-**Customer Engagement** : Enhance customer service and support by providing accessible and responsive communication channels, leading to improved customer satisfaction and retention.
+### Customer Engagement : 
+Enhance customer service and support by providing accessible and responsive communication channels, leading to improved customer satisfaction and retention.
 
 ## User personas
 ### Emma
