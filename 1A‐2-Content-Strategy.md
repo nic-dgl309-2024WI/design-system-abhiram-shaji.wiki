@@ -30,15 +30,18 @@ An eco-conscious beginner, needs a way to learn about sustainable gardening prac
 
 ## Call to actions
 
-### Expand Customer Reach
-"Explore Our Product Range – Find Your Perfect Plant"
-
+### Product Discovery
+Discover Your Perfect Plant Now!
+### Sales Increase
+Give the Gift of Green - Buy a Gift Certificate Today!
+### Personalized Recommendations
+Explore Annette's Top Picks!
+### Trust and Credibility Building
+Hear From Our Happy Plant Parents!
 ### Community Engagement
-"Connect with Fellow Gardeners – Join Our Facebook Group Now!"
-
-
-### Seasonal Revenue Growth
-"Winter Specials Available – Shop Now and Brighten Your Garden!"
+Stay Updated - Check Out Our Latest News!
+### Customer Engagement
+Get in Touch With Us - We're Here to Help!
 
 ## Content outline
 
