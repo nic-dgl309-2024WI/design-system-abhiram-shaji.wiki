@@ -23,19 +23,15 @@ A professional landscaper needs a way to source a wide variety of high-quality p
 An eco-conscious beginner, needs a way to learn about sustainable gardening practices and find suitable plants for small spaces so that they can start an environmentally friendly garden at home.
 
 ## Call to actions
+
 ### Expand Customer Reach:
-"Discover Our Unique Plant Selection – Visit Us Today!"
 "Explore Our Product Range – Find Your Perfect Plant"
-"Join Our Gardening Community – Get Exclusive Tips and Offers!"
 
 ### Community Engagement:
 "Connect with Fellow Gardeners – Join Our Facebook Group Now!"
-"Share Your Garden Stories – Tag Us on Instagram!"
-"Get Inspired – Browse Our Photo Gallery on Facebook"
-"Learn More About Sustainable Gardening Practices"
+
 
 ### Seasonal Revenue Growth:
 "Winter Specials Available – Shop Now and Brighten Your Garden!"
-"Exclusive Winter Offers – Don’t Miss Out, Visit Our Store!"
 
 ## Content outline
