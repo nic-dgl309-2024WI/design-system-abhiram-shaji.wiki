@@ -55,7 +55,7 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 
 1. Welcome Banner: A brief introduction to Outback Nursery with engaging visuals.
 2. Featured Sections
-   * CTA to Seasonal Highlights: Directing users to the "Seasonal Closure" page for seasonal plant recommendations.
+   * CTA to Seasonal Highlights: Directing users to the "Seasonal Deals" page for seasonal plant recommendations.
    * Plant Selection: Preview with a CTA to the full "Plant Selection" page.
    * Annette's Favourites: Teaser with a CTA to the detailed list of Annette's top picks.
    * Gift Certificates: CTA to gift card purchase section
@@ -84,7 +84,7 @@ Top 10 Lists: Each category as a sub-section (Weeping Japanese Maples, Dwarf Con
 3. Google Maps Location
 
 ### Nursery Info Page
-1. Seasonal Closure Information
+1. Seasonal Deals
 2. Recommended Websites
 3. Nursery Specialization
 4. Additional Products
