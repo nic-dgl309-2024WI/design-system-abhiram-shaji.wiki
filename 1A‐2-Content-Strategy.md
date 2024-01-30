@@ -48,8 +48,6 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 2.Footer
 * About Outback Nursery
 * Contact Info
-* Privacy Policy
-* Terms of Use
 * Sitemap
 
 
