@@ -25,7 +25,7 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 ## Call to actions
 
 * Product Discovery : _Discover Your Perfect Plant Now!_
-* See Seasonal Deals : Explore Now!
+* Seasonal Deals : _Explore Seasonal Deals Now!_
 * Sales Increase : _Give the Gift of Green (Buy a Gift Certificate Today!)_
 * Personalized Recommendations : _Explore Annette's Top Picks!_
 * Trust and Credibility Building : _Hear From Our Happy Plant Parents!_
