@@ -56,7 +56,7 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 ### Home Page
 
 1. Welcome Banner: A brief introduction to Outback Nursery with engaging visuals.
-2. CTA to Seasonal Highlights: Directing users to the "Peak Seasons" page for seasonal plant recommendations.
+2. CTA to Seasonal Highlights: Directing users to the "Seasonal Closure" page for seasonal plant recommendations.
 
 3. Featured Sections
    * Plant Selection: Preview with a CTA to the full "Plant Selection" page.
