@@ -66,8 +66,6 @@ _Zoey_ : An eco-conscious beginner, needs a way to learn about sustainable garde
 * Plant Selection
 * Contact & Location
 * Nursery Info
-* Contact & Location
-* Nursery Info
 * Gift Certificates
 * Social & News
 
