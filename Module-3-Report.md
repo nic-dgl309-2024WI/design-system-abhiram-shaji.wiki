@@ -1,9 +1,8 @@
-### Website Wireframe Enhancement Report
+# Website Wireframe Enhancement Report
 
-#### Introduction
 This report presents the changes that were affected on the website wireframes following insights that were obtained from a recent presentation. It sought to bring out an even better user experience for improved site navigation, more user involvement, and the user content coherence as a whole from the site.
 
-#### Changes and Rationale
+## Changes and Rationale
 
 1. **Navigation Simplification**
 - **Action Taken:** Removed the home button from the navbar.
