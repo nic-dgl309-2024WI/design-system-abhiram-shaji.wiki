@@ -37,5 +37,5 @@ Rationale: This will smooth user flows and allow the introduction to the site to
 - **Action Taken:** Added breadcrumbs.
 Rationale: Enhancing the site navigation could, therefore, increase the ability of the site to communicate to the user and make him more aware of the location within the site.
 
-#### Conclusion
+## Conclusion
 It, therefore, underscores wireframe advancements as user-centric to the direct approach, streamlined navigation enhancing engagement, and coherence of content relevance. These are some of the changes which are anticipated to better the user experience with increased site usability and fostering better engagement of the target audience.
