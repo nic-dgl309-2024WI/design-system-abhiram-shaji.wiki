@@ -6,7 +6,7 @@ This report presents the changes that were affected on the website wireframes fo
 
 1. **Navigation Simplification**
 - **Action Taken:** Removed the home button from the navbar.
-• **Rationale:** The logo is re-used as a home link, lessening redundancy and following web best practices.
+- **Rationale:** The logo is re-used as a home link, lessening redundancy and following web best practices.
 
 2. **User Engagement Improvement**
 - **Action Taken:** Added a 'Get in Touch' form on the site.
@@ -21,11 +21,11 @@ This report presents the changes that were affected on the website wireframes fo
 - Rearranged the order of CTAs for logical flow.
 - Added a CTA for 'About Us' in the hero section.
 - Implemented a direct CTA link from the hero to the 'Get in Touch' form.
-Rationale: This will smooth user flows and allow the introduction to the site to flow through the content in the hero section.
+- Rationale: This will smooth user flows and allow the introduction to the site to flow through the content in the hero section.
 
 5. **Content and Navigation Streamlining**
 - **Action Taken:** Removed redundant CTA sections and introduced a new section for additional products and services.
-**Rationale:** Brings down redundancy in navigation and widens the scope of content to offer the user a complete view of the offer available.
+- **Rationale:** Brings down redundancy in navigation and widens the scope of content to offer the user a complete view of the offer available.
 
 6. **Interface Consistency Enhancement**
 
